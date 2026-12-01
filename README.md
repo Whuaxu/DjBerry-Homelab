@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
 <img src="https://img.shields.io/badge/Raspberry%20Pi%20OS-Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Raspberry Pi OS (Debian)" />
 <br />
-<img src="https://img.shields.io/badge/services-15-2fd158?style=for-the-badge&labelColor=0d0d0f" alt="15 services" />
+<img src="https://img.shields.io/badge/services-16-2fd158?style=for-the-badge&labelColor=0d0d0f" alt="16 services" />
 <img src="https://img.shields.io/badge/open%20ports-0-ff9500?style=for-the-badge&labelColor=0d0d0f" alt="0 open ports" />
 <img src="https://img.shields.io/badge/secrets%20in%20repo-0-ff3b30?style=for-the-badge&labelColor=0d0d0f" alt="0 secrets in repo" />
 
@@ -31,6 +31,7 @@ Every service lives in its own folder under [`docker/`](docker/) with a single `
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homepage.png" width="32" /> | [**Homepage**](docker/homepage/compose.yml) | Custom-themed dashboard with live status and stats for every service |
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plex.svg" width="32" /> | [**Plex**](docker/plex/compose.yml) | Media server for the TVs and phones at home |
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/jellyfin.svg" width="32" /> | [**Jellyfin**](docker/jellyfin/compose.yml) | Open-source media server on the same library, for the TVs with a Jellyfin app |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/seerr.svg" width="32" /> | [**Seerr**](docker/seerr/compose.yml) | Discover trending movies and shows, see what is already in Jellyfin and keep a shared household wishlist |
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/radarr.svg" width="32" /> | [**Radarr**](docker/radarr/compose.yml) | Movie library management |
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/sonarr.svg" width="32" /> | [**Sonarr**](docker/sonarr/compose.yml) | TV library management and calendar |
 | <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/bazarr.svg" width="32" /> | [**Bazarr**](docker/bazarr/compose.yml) | Subtitles for the movie and TV library |
@@ -126,6 +127,7 @@ Every stack follows the same rules:
 │   │   ├── compose.yml
 │   │   └── disk-guard.sh          ← cron: stops all torrents below 30 GB free
 │   ├── radarr/               compose.yml
+│   ├── seerr/                compose.yml
 │   ├── sonarr/               compose.yml
 │   ├── uptime-kuma/          compose.yml
 │   └── waha/
