@@ -3,7 +3,7 @@
 - Multimedia:
     - Plex:
         id: plex
-        icon: plex.png
+        icon: sh-plex.png
         href: http://plex.lan/web
         description: Pelis y series de casa
         siteMonitor: http://{{HOMEPAGE_VAR_PI_IP}}:32400/identity

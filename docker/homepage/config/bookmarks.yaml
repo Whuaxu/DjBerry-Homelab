@@ -8,7 +8,7 @@
           href: https://login.tailscale.com/admin/machines
           description: Dispositivos
     - Plex.tv:
-        - icon: plex.png
+        - icon: sh-plex.png
           href: https://app.plex.tv
           description: Watchlist
     - Homepage:
