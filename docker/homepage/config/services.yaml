@@ -12,6 +12,20 @@
           url: http://{{HOMEPAGE_VAR_PI_IP}}:32400
           key: "{{HOMEPAGE_VAR_PLEX_TOKEN}}"
           fields: ["streams", "movies", "tv"]
+    - Jellyfin:
+        id: jellyfin
+        icon: jellyfin.png
+        href: http://jellyfin.lan
+        description: La misma biblioteca, en abierto
+        siteMonitor: http://{{HOMEPAGE_VAR_PI_IP}}:8096/health
+    - Seerr:
+        id: seerr
+        icon: seerr.png
+        href: http://seerr.lan
+        description: Descubrir y lista de deseos
+        siteMonitor: http://{{HOMEPAGE_VAR_PI_IP}}:5055/api/v1/status
+
+- Biblioteca y descargas:
     - Sonarr:
         id: sonarr
         icon: sonarr.png
@@ -44,17 +58,6 @@
           type: bazarr
           url: http://{{HOMEPAGE_VAR_PI_IP}}:6767
           key: "{{HOMEPAGE_VAR_BAZARR_KEY}}"
-    - qBittorrent:
-        id: qbittorrent
-        icon: qbittorrent.png
-        href: http://qbittorrent.lan
-        description: Descargas
-        siteMonitor: http://{{HOMEPAGE_VAR_PI_IP}}:8080
-        widget:
-          type: qbittorrent
-          url: http://{{HOMEPAGE_VAR_PI_IP}}:8080
-          username: "{{HOMEPAGE_VAR_QBIT_USER}}"
-          password: "{{HOMEPAGE_VAR_QBIT_PASS}}"
     - Prowlarr:
         id: prowlarr
         icon: prowlarr.png
@@ -66,6 +69,17 @@
           url: http://{{HOMEPAGE_VAR_PI_IP}}:9696
           key: "{{HOMEPAGE_VAR_PROWLARR_KEY}}"
           fields: ["numberOfGrabs", "numberOfQueries"]
+    - qBittorrent:
+        id: qbittorrent
+        icon: qbittorrent.png
+        href: http://qbittorrent.lan
+        description: Descargas
+        siteMonitor: http://{{HOMEPAGE_VAR_PI_IP}}:8080
+        widget:
+          type: qbittorrent
+          url: http://{{HOMEPAGE_VAR_PI_IP}}:8080
+          username: "{{HOMEPAGE_VAR_QBIT_USER}}"
+          password: "{{HOMEPAGE_VAR_QBIT_PASS}}"
 
 - Red y seguridad:
     - AdGuard Home:
