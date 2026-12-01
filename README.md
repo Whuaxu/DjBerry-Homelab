@@ -57,13 +57,16 @@ flowchart LR
         NPM["🔀 Nginx Proxy Manager<br/>*.lan reverse proxy"]
         HP["🎛️ Homepage"]
         PT["🐳 Portainer"]
+        AH["❤️‍🩹 autoheal<br/>restarts any unhealthy container"]
 
         subgraph media["🎬 Media stack"]
             PR["Prowlarr"]
+            FS["FlareSolverr<br/>helper proxy"]
             RS["Radarr · Sonarr"]
             BZ["Bazarr<br/>subtitles"]
             QB["qBittorrent"]
             PX["Plex · Jellyfin"]
+            SR["Seerr<br/>household wishlist"]
         end
 
         DATA[("💾 /srv/data<br/>media + downloads")]
@@ -76,11 +79,13 @@ flowchart LR
     WAC["☁️ WhatsApp"]
 
     D -- "DNS :53" --> AG
-    D -- "http://service.lan" --> NPM
+    D -- "service.lan (HTTP)" --> NPM
     VPN -.-> AG
     VPN -.-> NPM
-    NPM --> HP & PT & RS & BZ & PX
+    NPM --> HP & PT & RS & BZ & PX & SR
+    SR -- "Jellyfin API" --> PX
     PR --> RS --> QB --> DATA
+    PR --> FS
     RS --> BZ -- "subtitles" --> DATA
     DATA -- "read-only" --> PX
     WA -- "outbound only" --> WAC
